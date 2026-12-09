@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+</head>
+<body>
+    <header>
+        <h1>Portfolio</h1>
+        <nav>
+            <ul>  
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+            <h1>Contactez-moi</h1>
+            </ul>
+            </nav>
+            </header>  
+            
+            
+            <main>
+                <h2>Contactez-moi</h2>
+                <form action="" method="post">
+                    <label for="nom">Nom</label> <br>
+                    <input type="text" name="nom" id="nom" required /> <br>
+                    
+                    <label for="email">Email</label> <br>
+                    <input type="email" name="email" id="email" required /> <br> 
+
+                    <label for="age">Age</label> <br> 
+                    <input type="number" name="age" id="age" required /> <br>
+
+                    <label>Vous pouvez me contacter pour</label><br>
+                    <input type="checkbox" name="besoin" id="formation" /> <label for="formation">Une formation</label>  
+                    <input type="checkbox" name="besoin" id="developpement" /> <label for="developpement">Un développement</label>
+                    <input type="checkbox" name="besoin" id="consulting" /> <label for="consulting">Du consulting</label>
+                    <br>
+            </main>
+            
+             
+
+                <label for="arrondissement">Selectionnez votre arrondissement</label>
+                <select name="arrondissement" id="arrondissement">
+                    <option value="1">1er</option>
+                    <option value="2">2eme</option>
+                    <option value="3">3eme</option>
+                    <option value="4">4eme</option>
+                    <option value="5">5eme</option>
+                </select> <br>
+                
+                <label>Vous etes </label> <br>
+                <input type="radio" name="categorie" id="etudiant" /> <label for="etudiant">Etudiant</label> <br>
+                <input type="radio" name="categorie" id="salarie" /> <label for="salarie">Salarié</label>  <br>
+                <input type="radio" name="categorie" id="chaumage" /> <label for="chaumage">Au chaumage</label> <br>
+
+                
+                <label for="message">Message</label> <br>
+                <textarea name="message" id="message"  ></textarea> <br>
+
+                <button type="submit">Envoyer</button><br>
+            </form>
+        </main> 
+
+                
+
+                
+   
+    
+</body>
+</html>
+  
