@@ -396,11 +396,11 @@ body.sombre .card .badge {
     color: #30243A;
 } 
 
-/* Navbar de la page Accueil en mode sombre  
+    
 body.sombre .navbar .navbar-brand,
 body.sombre .navbar .nav-link {
     color: #F5EAF7  ;
-}*/
+}
 
 /* Liens lorsque la souris passe dessus */
 body.sombre .navbar .nav-link:hover,
@@ -409,5 +409,23 @@ body.sombre .navbar .nav-link.active {
     background-color: #B995D0;
  
 }
+  
+body.sombre .drawer {
+    --drawer-bg: #30243A;
+    --drawer-color: #F5EAF7;
+    color-scheme: dark;
+}
 
+body.sombre .drawer .nav-link {
+    color: #F5EAF7;
+}
+
+body.sombre .drawer .nav-link.active {
+    background-color: #B995D0;
+    color: #30243A;
+}
+
+body.sombre .drawer .drawer-title {
+    color: #F5EAF7;
+}
  
