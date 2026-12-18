@@ -14,8 +14,9 @@ function basculer() {
 
     if (body.classList.contains("sombre")) {
         bouton.textContent = "Mode clair";
+
     } else {
-        bouton.textContent = "Mode sombre";
+        bouton.textContent = "Mode méchant";
     }
 }
 
