@@ -16,7 +16,7 @@ function basculer() {
         bouton.textContent = "Mode clair";
 
     } else {
-        bouton.textContent = "Mode méchant";
+        bouton.textContent = "Mode méchant  ";
     }
 }
 

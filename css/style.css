@@ -375,14 +375,13 @@ body.sombre .navbar .navbar-nav .nav-link {
     color: #F5EAF7;
 } 
  
-/* Cartes de la page Accueil */
+ 
 body.sombre .carte,
 body.sombre .carte h3,
 body.sombre .carte p {
     color: #F5EAF7;
 }
-
-/* Cartes de la page Projets */
+ 
 body.sombre .card,
 body.sombre .card h5,
 body.sombre .card p,
@@ -390,7 +389,7 @@ body.sombre .card-text {
     color: #F5EAF7;
 }
 
- /* Badges des projets en mode sombre */
+  
 body.sombre .card .badge {
     background-color: var(--mauve);
     color: #30243A;
@@ -402,7 +401,7 @@ body.sombre .navbar .nav-link {
     color: #F5EAF7  ;
 }
 
-/* Liens lorsque la souris passe dessus */
+ 
 body.sombre .navbar .nav-link:hover,
 body.sombre .navbar .nav-link.active {
     color: #30243A   ;
